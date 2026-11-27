@@ -1,6 +1,8 @@
 <div align="center">
 
-# Eduardo Mora ### Estudiante de ASIR · Ciberseguridad defensiva · Redes
+# Eduardo Mora
+
+### Estudiante de ASIR · Ciberseguridad defensiva · Redes
 
 <pre>
 +------------------------------------------------+
